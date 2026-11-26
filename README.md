@@ -5,7 +5,7 @@ name: README
 
 # RelateDB Ideas
 
-> A curated collection of things you can build with [RelateDB](https://relatedb.ai) —
+> A collection of things you could build with [RelateDB](https://relatedb.ai) —
 > the embedded, in-memory property graph engine that speaks Cypher, ships as a single binary,
 > runs in the browser (WASM), on phones and edge devices, persists to a WAL + Parquet checkpoint,
 > and serves Bolt / HTTP / MCP / stdio from one process.
