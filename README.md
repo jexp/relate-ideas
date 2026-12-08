@@ -251,6 +251,10 @@ Swap the pattern for any other slice — `(p:Project)-[:IN_CATEGORY]->(c:Categor
   analyzable graph history.
 - **[Migration Planner](Project/migration-planner.md)** — before a framework jump, query every usage of the old API
   across repos; the migration backlog writes itself as a Cypher result.
+- **[ShakeFix + Relate](Project/shakefix-relate.md)** *(built — [repo](https://github.com/spacenos-cto/shakefix-relate), [live](https://spacenos-cto.github.io/shakefix-relate/web/))* — a phone
+  shake opens a throwaway graph (screen → component → files → tests); Cypher decides what an
+  agent's fix may touch (ALLOW / HOLD / BLOCK) and one query finds every user who saw the same
+  bug and never reported it. Tested on the OpenTelemetry demo shop.
 
 ## Cybersecurity
 
