@@ -301,6 +301,9 @@ Swap the pattern for any other slice — `(p:Project)-[:IN_CATEGORY]->(c:Categor
 - **[Tools as Graphs](Project/tools-as-graphs.md)** — an MCP toolset as a graph: typed data-dependency edges
   plus call sequences mined from agent traces; tool selection, sequencing, parallel-call batching, and
   code-mode composition as queries.
+- **[Toolgraph](Project/toolgraph.md)** *(built: [repo](https://github.com/yigitcankzl/toolgraph), [live](https://yigitcankzl.github.io/toolgraph/))*: Tools as Graphs
+  acting at the call: an MCP proxy walks the tool graph to order the steps a task needs, refuses (once) a write into a table
+  the agent never saw listed, and keeps each refusal and read-back as an edge in Relate. Measured on real MCP servers.
 - **[The Graph-Walking Agent Cursor](Project/the-graph-walking-agent-cursor.md)** — `next_hop(node, goal)` as
   the MCP tool instead of `run_query`: the agent walks real edges, one typed choice at a time, context
   accumulating — hallucinated Cypher structurally impossible because the options came from the store.
