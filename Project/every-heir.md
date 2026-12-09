@@ -75,5 +75,5 @@ Georgia only. A worksheet to bring to a lawyer, not legal advice.
 
 - Repo: https://github.com/StephenSook/every-heir
 - Live, no install: https://every-heir.vercel.app
-- Demo video (1:58): https://youtu.be/h_fBL2ACivw
+- Demo video (1:59): https://youtu.be/9SQATZLBsHo
 - iPhone: https://apps.apple.com/us/app/id6841860270
