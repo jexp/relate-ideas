@@ -669,6 +669,10 @@ The complexity was never the graph; it was the *getting it in*.
   dedup with reviewable candidate matches.
 - **[Family Tree, But With the Awkward Parts](Project/family-tree-but-with-the-awkward-parts.md)** — real genealogy with remarriages,
   adoptions, migrations as temporal edges; "are we related, and how?"
+- **[Every Heir](Project/every-heir.md)** *(built: [repo](https://github.com/StephenSook/every-heir), [live](https://every-heir.vercel.app))*: Georgia
+  family land passed down with no will, replayed death by death under the rule in force that day. One Cypher
+  query multiplies the fractions down every line of descent, so "how are we related?" also answers "how much do
+  you own?" (J. C. Reed: 1/2 + 1/8 = 5/8). Checked on 8 Georgia court cases, with refusals instead of guesses.
 - **[Decision Journal](Project/decision-journal.md)** (the Obsidian-native one — life choices as graph events; retro decision-quality
   queries ("what did I actually know when I chose?").
 - **[Choose-Your-Own-Adventure Engine](Project/choose-your-own-adventure-engine.md)** — the story graph is the database; readers
