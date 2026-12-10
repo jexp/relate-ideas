@@ -366,6 +366,10 @@ Swap the pattern for any other slice — `(p:Project)-[:IN_CATEGORY]->(c:Categor
   MusicBrainz imports from Neo4j in Practice (Chris & Luanne's book) — the
   classic band/member/recording graph, now with WhoSampled/Discogs layering,
   embedded.
+  - **[Segue](Project/segue.md)** (built) — the documented path between any two
+    musicians, every step with its source; Wikidata in one `.rl` file, browser WASM,
+    Python and MCP. [Live](https://segue.arpitkhandelwal.com) ·
+    [code](https://github.com/Arpit-Khandelwal/segue)
 - **[Sports Dynamics](Project/sports-dynamics.md)** — passes as edges in a match graph (StatsBomb open data!);
   xT-style analyses with plain Cypher over event streams.
 - **[Labanotation Playback](Project/labanotation-playback.md)** — dance scores as temporal graphs: Labanotation's
