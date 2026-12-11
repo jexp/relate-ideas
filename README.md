@@ -212,6 +212,9 @@ Swap the pattern for any other slice — `(p:Project)-[:IN_CATEGORY]->(c:Categor
   "what breaks if I delete this function?" — reachability in Cypher, on your disk.
   *Lineage: jQAssistant (the OG — a Neo4j-backed code graph from 2013), Sourcegraph,
   CodeGraphContext, Graphicle — which already has a RelateDB port.*
+- **[BugTrail](Project/bugtrail.md)** *(built: [repo](https://github.com/zz75da/bugtrail), [live](https://zz75da.github.io/bugtrail/))*: report-time bug triage
+  on a code + tests + git-history graph: from the issue text, suspect functions with the path that explains each, tests to run,
+  co-changes and similar past fixes. A `next_hop` MCP tool walks the graph. Measured on 150 SWE-bench issues.
 - **[Architecture Diagram That Never Lies](Project/architecture-diagram-that-never-lies.md)** — services, tables, topics and jobs from
   real configs (k8s manifests, terraform, docker-compose) into one graph; the
   diagram is a *view*, the graph is the truth.
