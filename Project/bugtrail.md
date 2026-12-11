@@ -27,7 +27,7 @@ USES_TECH:
 
 **Built:** [github.com/zz75da/bugtrail](https://github.com/zz75da/bugtrail)
 · [live in the browser](https://zz75da.github.io/bugtrail/) (RelateDB WASM)
-· [2-minute video](https://www.youtube.com/watch?v=ubrMLwkIJhk)
+· [2-minute video]([https://www.youtube.com/watch?v=r5ObL7MrFic])
 
 ## What
 
