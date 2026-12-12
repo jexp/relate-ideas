@@ -371,6 +371,10 @@ Swap the pattern for any other slice — `(p:Project)-[:IN_CATEGORY]->(c:Categor
 - **[Labanotation Playback](Project/labanotation-playback.md)** — dance scores as temporal graphs: Labanotation's
   movement columns as `(:Movement)` nodes scoped by body part and time-span, the repertoire's motifs and casting as
   queries, folk-dance preservation corpora as the pilot data — a company's whole repertoire as one `.cl` file.
+- **[relate-ves](Project/relate-ves.md)** (built) — a published groundwater survey (VES, Nigeria) as a provenance
+  graph: field readings → authors' model file → printed table, linked by `PRINTED_FROM`. Following the links finds the 4 printed
+  models that do not fit the readings; the printed table alone finds 1. [Repo](https://github.com/dannwaneri/relate-ves) ·
+  [live](https://dannwaneri.github.io/relate-ves/)
 
 ## Narratives & Fandom
 
